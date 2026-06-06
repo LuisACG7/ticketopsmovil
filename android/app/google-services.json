@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1061438035308",
+    "project_id": "tickeops",
+    "storage_bucket": "tickeops.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061438035308:android:e5b850a56e84a0b4200f49",
+        "android_client_info": {
+          "package_name": "com.example.ticketops"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1061438035308-n5ireltv05te79a1vlpvrg5me9nmot54.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ticketops",
+            "certificate_hash": "f768e90ac357dec645464566f5aff8a3c96c7bb2"
+          }
+        },
+        {
+          "client_id": "1061438035308-lc5jmoenfl4cjee0o6m4jirqkggp7ju6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKyAVejl0SKENLQ9_YacOwbqSbTLIK2IM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1061438035308-lc5jmoenfl4cjee0o6m4jirqkggp7ju6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1061438035308-7au4gr7ubjntvej476db43ttlojitjvt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ticketops"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
